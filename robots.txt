@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wingchunkungfuvilanovaawwartemarcialtradicional.vilanovailageltru.info/sitemap.xml

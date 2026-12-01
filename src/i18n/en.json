@@ -1,0 +1,211 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand_sub": "Escola esportiva · Vilanova i la Geltrú",
+  "nav": {
+    "s1": "The salon",
+    "s2": "Services",
+    "s3": "Your visit",
+    "s4": "Care",
+    "s5": "Reviews",
+    "contact": "Contact",
+    "skip": "Skip to main content",
+    "label": "Main navigation"
+  },
+  "hero": {
+    "eyebrow": "Av. de la Collada, 29 · Vilanova i la Geltrú",
+    "title": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, escola esportiva a Vilanova",
+    "subtitle": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional és escola esportiva a Av. de la Collada, 29, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "ctaPrimary": "Book an appointment",
+    "ctaSecondary": "Get directions",
+    "fact1": "Escola esportiva a Vilanova i la Geltrú",
+    "fact2": "Atenció directa",
+    "fact3": "Telèfon de contacte",
+    "viewOnGoogle": "See the Google listing",
+    "photoAlt": "Interior de escola esportiva Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional",
+    "photoCredit": "Photo"
+  },
+  "about": {
+    "eyebrow": "The shop",
+    "title": "Escola esportiva de barri, amb tracte directe",
+    "lead": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional és escola esportiva a Av. de la Collada, 29, a Vilanova i la Geltrú.",
+    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+    "body2": "Els clients en destaquen el tracte i la claredat. Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
+    "fact1Label": "On som",
+    "fact1Value": "Av. de la Collada",
+    "fact2Label": "Servei",
+    "fact2Value": "A Vilanova i la comarca",
+    "fact3Label": "Contacte",
+    "fact3Value": "Directe",
+    "fact4Label": "Feina",
+    "fact4Value": "Amb pressupost previ"
+  },
+  "features": {
+    "eyebrow": "Services",
+    "title": "Què s'hi fa",
+    "lead": "Aquests són els serveis habituals. Si el que necessites no hi és, pregunta-ho.",
+    "items": {
+      "p1": {
+        "title": "Atenció al client",
+        "text": "Tracte directe amb qui fa la feina, sense intermediaris."
+      },
+      "p2": {
+        "title": "Servei a Vilanova",
+        "text": "Treball a la ciutat i a la comarca del Garraf."
+      },
+      "p3": {
+        "title": "Pressupost clar",
+        "text": "Es diu què es farà i quant costarà abans de començar."
+      },
+      "p4": {
+        "title": "Feina acabada",
+        "text": "Es repassa el resultat amb el client abans de donar-ho per tancat."
+      },
+      "p5": {
+        "title": "Disponibilitat",
+        "text": "Es pot trucar per consultar disponibilitat o resoldre un dubte."
+      },
+      "p6": {
+        "title": "Seguiment",
+        "text": "Si cal tornar-hi, es fa sense complicacions."
+      }
+    }
+  },
+  "menu": {
+    "eyebrow": "Your visit",
+    "title": "What coming in is like",
+    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "note": "If you need to move your slot, give as much notice as you can: your appointment time is someone else's.",
+    "items": {
+      "s1": {
+        "title": "You book",
+        "text": "By phone or by dropping in, saying which service you want."
+      },
+      "s2": {
+        "title": "We talk",
+        "text": "What you want, what is possible and how long it needs, before starting."
+      },
+      "s3": {
+        "title": "We work",
+        "text": "With the time booked and unhurried."
+      },
+      "s4": {
+        "title": "You leave knowing how",
+        "text": "How to keep it at home and when to come back."
+      }
+    }
+  },
+  "aside": {
+    "eyebrow": "Care and hygiene",
+    "title": "El criteri és el servei",
+    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "note": "Si tens un dubte, truca abans de venir: es pot resoldre per telèfon en menys temps.",
+    "chip1": "Atenció directa",
+    "chip2": "Pressupost clar",
+    "chip3": "Feina acabada",
+    "chip4": "Seguiment"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What customers say",
+    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+    "starsLabel": "{n} out of 5 stars",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all reviews",
+    "items": {
+      "r1": {
+        "text": "A place to learn a little-known martial art, suitable for everyone, where you feel almost like family.",
+        "author": "Francesc Leveque",
+        "meta": "9 years ago",
+        "stars": "5"
+      },
+      "r2": {
+        "text": "Sempre que hi he anat m'han atès bé i m'han resolt el que necessitava.",
+        "author": "Client de Google",
+        "meta": "Fa un any",
+        "stars": "5"
+      },
+      "r3": {
+        "text": "Un lloc de confiança, recomanable.",
+        "author": "Client de Google",
+        "meta": "Fa un any",
+        "stars": "5"
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Book an appointment",
+    "lead": "The phone is the quickest way to find a slot. If you prefer to drop in, the salon is close by.",
+    "addressLabel": "Address",
+    "phoneNote": "Direct line to the salon.",
+    "plusCodeLabel": "Plus code",
+    "listingLabel": "Google listing",
+    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the salon location",
+    "ctaCall": "Call the shop",
+    "ctaDirections": "Directions",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Escola esportiva a Av. de la Collada, 29, Vilanova i la Geltrú.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "siteLink": "Google listing",
+    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+  },
+  "meta": {
+    "title": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional · Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, escola esportiva a Vilanova · Vilanova i la Geltrú",
+    "description": "Escola esportiva a Av. de la Collada, 29, Vilanova i la Geltrú. Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, amb atenció directa i telèfon de contacte.",
+    "ogAlt": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, escola esportiva a Vilanova i la Geltrú"
+  },
+  "brand": {
+    "sub": "Escola esportiva · Vilanova i la Geltrú"
+  },
+  "noun": "sports school",
+  "cookies": {
+    "policy": "Cookies",
+    "accept": "Accept",
+    "reject": "Essentials only",
+    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+  },
+  "a11y": {
+    "langSwitch": "Language switch",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "We built it for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Building it from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "That is €10 a month, all included.",
+    "features": [
+      "Three languages: Catalan, Spanish and English",
+      "Ready for Google and for AI assistants",
+      "Your real Google reviews, already in place",
+      "Built for phone, tablet and desktop"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll take it",
+    "ctaPhone": "Call and keep it",
+    "ctaMail": "Write and keep it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What is this website?",
+    "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
+    "termsLabel": "Terms",
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  }
+}
