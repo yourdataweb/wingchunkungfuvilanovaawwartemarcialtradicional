@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wingchunkungfuvilanovaawwartemarcialtradicional.vilanovailageltru.info/sitemap.xml
+Sitemap: https://wing-chun-kung-fu-vilanova-aww-arte-marcial-tradicional.vilanovailageltru.info/sitemap.xml

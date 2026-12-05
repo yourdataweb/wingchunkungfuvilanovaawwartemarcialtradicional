@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Escola esportiva · Vilanova i la Geltrú",
+  "brand_sub": "Sports school · Vilanova i la Geltrú",
   "nav": {
     "s1": "The salon",
     "s2": "Services",
@@ -17,68 +17,68 @@
   },
   "hero": {
     "eyebrow": "Av. de la Collada, 29 · Vilanova i la Geltrú",
-    "title": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, escola esportiva a Vilanova",
-    "subtitle": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional és escola esportiva a Av. de la Collada, 29, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "title": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, sports school in Vilanova",
+    "subtitle": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional is a sports school at Av. de la Collada, 29, , in Vilanova i la Geltrú. Direct service, no middlemen.",
     "ctaPrimary": "Book an appointment",
     "ctaSecondary": "Get directions",
-    "fact1": "Escola esportiva a Vilanova i la Geltrú",
-    "fact2": "Atenció directa",
-    "fact3": "Telèfon de contacte",
+    "fact1": "Sports school in Vilanova i la Geltrú",
+    "fact2": "Direct service",
+    "fact3": "Contact phone",
     "viewOnGoogle": "See the Google listing",
-    "photoAlt": "Interior de escola esportiva Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional",
+    "photoAlt": "Inside Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional",
     "photoCredit": "Photo"
   },
   "about": {
     "eyebrow": "The shop",
-    "title": "Escola esportiva de barri, amb tracte directe",
-    "lead": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional és escola esportiva a Av. de la Collada, 29, a Vilanova i la Geltrú.",
-    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-    "body2": "Els clients en destaquen el tracte i la claredat. Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-    "fact1Label": "On som",
+    "title": "A neighbourhood sports school, with direct service",
+    "lead": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional is a sports school at Av. de la Collada, 29, , in Vilanova i la Geltrú.",
+    "body1": "What is done here is done with the person who needs it in front of you: we listen to what is needed, say what can be done and work at the pace each case requires.",
+    "body2": "Customers single out the service and the clarity. Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional works in Vilanova i la Geltrú and across the Garraf region.",
+    "fact1Label": "Where we are",
     "fact1Value": "Av. de la Collada",
-    "fact2Label": "Servei",
-    "fact2Value": "A Vilanova i la comarca",
-    "fact3Label": "Contacte",
-    "fact3Value": "Directe",
-    "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ",
+    "fact2Label": "Service",
+    "fact2Value": "In Vilanova and the region",
+    "fact3Label": "Contact",
+    "fact3Value": "Direct",
+    "fact4Label": "Work",
+    "fact4Value": "With a quote upfront",
     "illustrationAlt": "Illustration of a gym with a barbell, dumbbells and a bench"
   },
   "features": {
     "eyebrow": "Services",
-    "title": "Què s'hi fa",
-    "lead": "Aquests són els serveis habituals. Si el que necessites no hi és, pregunta-ho.",
+    "title": "What we do",
+    "lead": "These are the usual services. If what you need is not here, just ask.",
     "items": {
       "p1": {
-        "title": "Atenció al client",
-        "text": "Tracte directe amb qui fa la feina, sense intermediaris."
+        "title": "Customer service",
+        "text": "Dealing directly with the person doing the work, no middlemen."
       },
       "p2": {
-        "title": "Servei a Vilanova",
-        "text": "Treball a la ciutat i a la comarca del Garraf."
+        "title": "Serving Vilanova",
+        "text": "Working in the town and across the Garraf region."
       },
       "p3": {
-        "title": "Pressupost clar",
-        "text": "Es diu què es farà i quant costarà abans de començar."
+        "title": "A clear quote",
+        "text": "You are told what will be done and what it will cost before we start."
       },
       "p4": {
-        "title": "Feina acabada",
-        "text": "Es repassa el resultat amb el client abans de donar-ho per tancat."
+        "title": "Finished work",
+        "text": "The result is reviewed with the customer before it is called done."
       },
       "p5": {
-        "title": "Disponibilitat",
-        "text": "Es pot trucar per consultar disponibilitat o resoldre un dubte."
+        "title": "Availability",
+        "text": "You can call to check availability or settle a question."
       },
       "p6": {
-        "title": "Seguiment",
-        "text": "Si cal tornar-hi, es fa sense complicacions."
+        "title": "Follow-up",
+        "text": "If it needs another visit, that is arranged without fuss."
       }
     }
   },
   "menu": {
     "eyebrow": "Your visit",
     "title": "What coming in is like",
-    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "lead": "Call, explain what is needed and agree when it happens.",
     "note": "If you need to move your slot, give as much notice as you can: your appointment time is someone else's.",
     "items": {
       "s1": {
@@ -101,13 +101,13 @@
   },
   "aside": {
     "eyebrow": "Care and hygiene",
-    "title": "El criteri és el servei",
-    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
-    "note": "Si tens un dubte, truca abans de venir: es pot resoldre per telèfon en menys temps.",
-    "chip1": "Atenció directa",
-    "chip2": "Pressupost clar",
-    "chip3": "Feina acabada",
-    "chip4": "Seguiment"
+    "title": "Judgement is the service",
+    "text": "The difference between service and good service is judgement: knowing what suits each case and saying it plainly, without selling more than is needed.",
+    "note": "If you have a question, call before coming in: it can often be sorted out over the phone in less time.",
+    "chip1": "Direct service",
+    "chip2": "Clear quote",
+    "chip3": "Finished work",
+    "chip4": "Follow-up"
   },
   "reviews": {
     "eyebrow": "Reviews",
@@ -125,15 +125,15 @@
         "stars": "5"
       },
       "r2": {
-        "text": "Sempre que hi he anat m'han atès bé i m'han resolt el que necessitava.",
-        "author": "Client de Google",
-        "meta": "Fa un any",
+        "text": "Every time I have been, they have looked after me and sorted what I needed.",
+        "author": "Google reviewer",
+        "meta": "A year ago",
         "stars": "5"
       },
       "r3": {
-        "text": "Un lloc de confiança, recomanable.",
-        "author": "Client de Google",
-        "meta": "Fa un any",
+        "text": "A place you can trust, recommended.",
+        "author": "Google reviewer",
+        "meta": "A year ago",
         "stars": "5"
       }
     }
@@ -154,7 +154,7 @@
     "whatsappCta": "Message on WhatsApp"
   },
   "footer": {
-    "tagline": "Escola esportiva a Av. de la Collada, 29, Vilanova i la Geltrú.",
+    "tagline": "Sports school at Av. de la Collada, 29, , Vilanova i la Geltrú.",
     "navTitle": "Sections",
     "contactTitle": "Contact",
     "legalTitle": "Information",
@@ -162,14 +162,13 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional · Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, escola esportiva a Vilanova · Vilanova i la Geltrú",
-    "description": "Escola esportiva a Av. de la Collada, 29, Vilanova i la Geltrú. Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, amb atenció directa i telèfon de contacte.",
-    "ogAlt": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, escola esportiva a Vilanova i la Geltrú"
+    "title": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional · Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, sports school in Vilanova · Vilanova i la Geltrú",
+    "description": "Sports school at Av. de la Collada, 29, , Vilanova i la Geltrú. Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, with direct service and a contact phone.",
+    "ogAlt": "Wing Chun Kung Fu Vilanova AWW Arte Marcial Tradicional, sports school in Vilanova i la Geltrú"
   },
   "brand": {
-    "sub": "Escola esportiva · Vilanova i la Geltrú"
+    "sub": "Sports school · Vilanova i la Geltrú"
   },
-  "noun": "sports school",
   "cookies": {
     "policy": "Cookies",
     "accept": "Accept",
@@ -189,7 +188,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -207,6 +206,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }
